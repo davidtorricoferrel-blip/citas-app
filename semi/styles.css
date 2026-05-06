@@ -1,0 +1,115 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #ffffff;
+    padding: 15px;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* TITULOS */
+h2, h3 {
+    text-align: center;
+}
+
+/* FORMULARIO */
+.formulario {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* INPUTS */
+input, select {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background: #1e293b;
+    color: white;
+    flex: 1 1 180px;
+    min-width: 150px;
+}
+
+/* BOTONES */
+.botones {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    margin: 5px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.guardar { background:#22c55e; }
+.exportar { background:#3b82f6; }
+.importar { background:#f59e0b; }
+
+/* TABLA */
+.table-container {
+    overflow-x: auto; /* 🔥 clave para móvil */
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px; /* evita que se rompa */
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #475569;
+    text-align: center;
+}
+
+th {
+    background:#334155;
+    color:#facc15;
+}
+
+/* BOTONES TABLA */
+td button {
+    padding: 5px 8px;
+    font-size: 12px;
+    margin: 2px;
+}
+
+/* 🔥 MOBILE (CELULAR) */
+@media (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    input, select {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .botones {
+        display: flex;
+        flex-direction: column;
+    }
+
+}

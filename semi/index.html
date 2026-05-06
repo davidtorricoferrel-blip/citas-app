@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Gestión de Citas</title>
+
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>📅 Programador de Citas</h2>
+<h3>Total: <span id="total">0</span></h3>
+
+<!-- 🔥 FORMULARIO -->
+<div class="formulario">
+
+<input type="text" id="usuario" placeholder="Usuario">
+<input type="text" id="celular" placeholder="+591 712 34567">
+
+<input type="text" id="password" placeholder="Contraseña">
+
+<input type="date" id="fecha">
+<input type="time" id="horaInicio">
+<input type="time" id="horaFin">
+
+<input type="text" id="monto" placeholder="Monto">
+
+<select id="estado" onchange="mostrarCampoOtro()">
+    <option value="">Estado</option>
+    <option value="Pagado">Pagado</option>
+    <option value="En proceso">En proceso</option>
+    <option value="Alta paga">Alta paga</option>
+    <option value="Problema">Problema</option>
+    <option value="Otro">Otro</option>
+</select>
+
+<input type="text" id="otroEstado" placeholder="Especificar" style="display:none;">
+
+</div>
+
+<!-- 🔥 BOTONES -->
+<div class="botones">
+    <button class="guardar" onclick="guardarCita()">Guardar</button>
+    <button class="exportar" onclick="exportarExcel()">Exportar</button>
+    <button class="importar" onclick="fileInput.click()">Importar</button>
+</div>
+
+<input type="file" id="fileInput" hidden>
+
+<!-- 🔥 TABLA RESPONSIVA -->
+<div class="table-container">
+<table id="tabla">
+<thead>
+<tr>
+<th>Nro</th>
+<th>Usuario</th>
+<th>Celular</th>
+<th>Contraseña</th>
+<th>Fecha</th>
+<th>Día</th>
+<th>Hora</th>
+<th>Monto</th>
+<th>Estado</th>
+<th>Acciones</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
